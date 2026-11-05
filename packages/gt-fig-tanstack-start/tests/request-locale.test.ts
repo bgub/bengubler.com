@@ -1,6 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { requestHandler } from "@tanstack/start-server-core";
+import {
+  createServerEntry,
+  getResponseHeaders,
+} from "@tanstack/start-server-core";
 import { getLocale, initializeGT } from "../src/index.server.ts";
 
 initializeGT({
@@ -15,10 +18,14 @@ test("requires an active TanStack request", () => {
 });
 
 test("resolves and memoizes the current request locale", async () => {
-  const handleRequest = requestHandler(() => {
-    const first = getLocale();
-    const second = getLocale();
-    return new Response(JSON.stringify({ first, second }));
+  const { fetch: handleRequest } = createServerEntry({
+    fetch: () => {
+      const first = getLocale();
+      const second = getLocale();
+      return new Response(JSON.stringify({ first, second }), {
+        headers: [...getResponseHeaders()],
+      });
+    },
   });
 
   const response = await handleRequest(
@@ -38,7 +45,9 @@ test("resolves and memoizes the current request locale", async () => {
 });
 
 test("isolates locales between requests", async () => {
-  const handleRequest = requestHandler(() => new Response(getLocale()));
+  const { fetch: handleRequest } = createServerEntry({
+    fetch: () => new Response(getLocale()),
+  });
 
   const [czechResponse, slovakResponse] = await Promise.all([
     handleRequest(

@@ -65,21 +65,19 @@ export function decodeTopo(topo: Topology, obj: TopoObject): DecodedTopology {
 
   return {
     type: "FeatureCollection",
-    features: obj.geometries.map(
-      (geometry): GeoFeature => ({
-        type: "Feature",
-        id: geometry.id,
-        properties: {},
-        geometry:
-          geometry.type === "Polygon"
-            ? { type: "Polygon", coordinates: geometry.arcs.map(decodeRing) }
-            : {
-                type: "MultiPolygon",
-                coordinates: geometry.arcs.map((polygon) =>
-                  polygon.map(decodeRing),
-                ),
-              },
-      }),
-    ),
+    features: obj.geometries.map((geometry): GeoFeature => ({
+      type: "Feature",
+      id: geometry.id,
+      properties: {},
+      geometry:
+        geometry.type === "Polygon"
+          ? { type: "Polygon", coordinates: geometry.arcs.map(decodeRing) }
+          : {
+              type: "MultiPolygon",
+              coordinates: geometry.arcs.map((polygon) =>
+                polygon.map(decodeRing),
+              ),
+            },
+    })),
   };
 }

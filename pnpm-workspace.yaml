@@ -2,6 +2,17 @@ packages:
   - packages/*
 
 packageExtensions:
-  gt@2.16.0:
+  gt@2.27.0:
     dependencies:
       "@babel/core": ^7.29.0
+  "@vercel/og@1.0.3":
+    dependencies:
+      harfbuzzjs: 0.10.0
+
+patchedDependencies:
+  "@vercel/og@1.0.3": patches/@vercel__og@1.0.3.patch
+
+# This Fig app uses the framework-independent analytics APIs.
+overrides:
+  "@vercel/analytics>next": "-"
+  "@vercel/speed-insights>next": "-"

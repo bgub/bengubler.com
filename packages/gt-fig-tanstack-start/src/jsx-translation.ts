@@ -165,7 +165,7 @@ function renderChildren(
   target: Translation | undefined,
 ): FigNode {
   if (target == null) return renderDefault(source);
-  if (typeof target === "string") return target;
+  if (typeof target === "string" || typeof target === "boolean") return target;
   if (Array.isArray(target)) {
     const sourceChildren = Array.isArray(source) ? source : [source];
     const elements = sourceChildren.filter(isValidElement) as TaggedElement[];
@@ -183,7 +183,7 @@ function renderChildren(
       }
     }
     return target.map((child) => {
-      if (typeof child === "string") return child;
+      if (typeof child === "string" || typeof child === "boolean") return child;
       if (isVariable(child)) {
         const variable = variables.get(child.k ?? "");
         return variable ? renderVariable(variable) : null;

@@ -1,10 +1,10 @@
-import { on } from "@bgub/fig-dom";
+import { useMenu } from "@bgub/fig-headless/menu";
 import { msg, useGT, useMessages } from "gt-fig-tanstack-start";
 import { type Theme, useTheme } from "@/components/theme-provider";
 
 const themeOptions: Array<{
   icon: string;
-  label: ReturnType<typeof msg>;
+  label: string;
   value: Theme;
 }> = [
   { value: "light", label: msg("Light"), icon: "icon-[lucide--sun]" },
@@ -14,12 +14,15 @@ const themeOptions: Array<{
 
 export function ThemeToggle() {
   const { setTheme, theme } = useTheme();
+  const menu = useMenu<Theme>({ onSelect: setTheme });
   const gt = useGT();
   const m = useMessages();
 
   return (
-    <details class="theme-picker relative shrink-0">
-      <summary
+    <div class="theme-picker relative shrink-0">
+      <button
+        type="button"
+        mix={menu.trigger()}
         class="theme-picker-trigger inline-flex size-9 items-center justify-center border border-border text-foreground transition-colors hover:bg-muted"
         aria-label={gt("Theme")}
       >
@@ -31,19 +34,21 @@ export function ThemeToggle() {
             aria-hidden="true"
           />
         ))}
-      </summary>
+      </button>
 
-      <div class="theme-picker-menu absolute end-0 bottom-11 z-50 w-36 border border-border bg-background p-1 text-foreground shadow-lg">
+      <div
+        mix={menu.menu()}
+        aria-label={gt("Theme")}
+        class="theme-picker-menu fixed m-0 w-36 border border-border bg-background p-1 text-foreground shadow-lg"
+      >
         {themeOptions.map((option) => (
           <button
             key={option.value}
             type="button"
             class={`theme-picker-option flex w-full items-center gap-2 px-2.5 py-2 text-start font-serif text-xs transition-colors ${theme === option.value ? "theme-picker-option-active" : ""}`}
-            aria-pressed={theme === option.value}
-            mix={on("click", (event) => {
-              setTheme(option.value);
-              const details = event.currentTarget.closest("details");
-              if (details) details.open = false;
+            mix={menu.radioItem(option.value, {
+              checked: theme === option.value,
+              closeOnSelect: true,
             })}
           >
             <span class={`${option.icon} size-3.5`} aria-hidden="true" />
@@ -51,6 +56,6 @@ export function ThemeToggle() {
           </button>
         ))}
       </div>
-    </details>
+    </div>
   );
 }

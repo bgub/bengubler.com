@@ -1,19 +1,15 @@
-import { type FigNode, useMemo, useState } from "@bgub/fig";
-import { on } from "@bgub/fig-dom";
+import type { FigNode } from "@bgub/fig";
+import { usePopover } from "@bgub/fig-headless/popover";
 import { useGT } from "gt-fig-tanstack-start";
 import { NavigationControls } from "./navigation-controls";
 import { NavigationLinks } from "./navigation-links";
 
 export function MobileNav(): FigNode {
-  const popoverRef = useMemo<{ current: HTMLDivElement | null }>(
-    () => ({ current: null }),
-    [],
-  );
-  const [isOpen, setIsOpen] = useState(false);
+  const menu = usePopover({ id: "mobile-menu-popover" });
   const gt = useGT();
 
   const closeMenu = () => {
-    popoverRef.current?.hidePopover();
+    menu.setOpen(false);
   };
 
   return (
@@ -21,32 +17,22 @@ export function MobileNav(): FigNode {
       <button
         type="button"
         class="site-mobile-menu-button inline-flex size-9 shrink-0 items-center justify-center bg-clip-padding text-sm font-medium transition-colors outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
-        aria-expanded={isOpen}
-        aria-controls="mobile-menu-popover"
-        aria-label={isOpen ? gt("Close menu") : gt("Open menu")}
-        popovertarget="mobile-menu-popover"
+        aria-label={menu.open ? gt("Close menu") : gt("Open menu")}
+        mix={menu.trigger()}
       >
         <span
           class={
-            isOpen ? "icon-[lucide--x] size-5" : "icon-[lucide--menu] size-5"
+            menu.open ? "icon-[lucide--x] size-5" : "icon-[lucide--menu] size-5"
           }
           aria-hidden="true"
         />
       </button>
 
       <div
-        bind={(element) => {
-          popoverRef.current = element;
-          return undefined;
-        }}
-        id="mobile-menu-popover"
         class="site-mobile-menu fixed inset-auto top-16 end-4 m-0 w-72 p-4 text-foreground"
-        popover="auto"
         role="dialog"
         aria-label={gt("Navigation menu")}
-        mix={on("toggle", (event) => {
-          setIsOpen(event.newState === "open");
-        })}
+        mix={menu.popover()}
       >
         <nav>
           <NavigationLinks

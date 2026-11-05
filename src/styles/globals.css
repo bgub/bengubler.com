@@ -1462,25 +1462,29 @@ li:last-child > .project-list-row,
   background: color-mix(in srgb, var(--chrome-blue) 11%, transparent);
 }
 
-.theme-picker > summary {
-  list-style: none;
-}
-
-.theme-picker > summary::-webkit-details-marker {
-  display: none;
-}
-
-.theme-picker[open] .theme-picker-trigger {
+.theme-picker-trigger[aria-expanded="true"] {
   background: color-mix(in srgb, var(--chrome-blue) 12%, var(--background));
   border-color: color-mix(in srgb, var(--chrome-blue) 55%, var(--border));
 }
 
 .theme-picker-menu {
+  inset: auto;
+  position-area: block-start span-inline-start;
+  margin-block-end: 0.5rem;
   border-color: color-mix(in srgb, var(--chrome-ink) 62%, transparent);
   box-shadow: 4px 4px 0 color-mix(in srgb, var(--chrome-ink) 18%, transparent);
 }
 
-.theme-picker-option:hover {
+@supports not (anchor-name: --theme-trigger) {
+  .theme-picker-menu {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.theme-picker-option:hover,
+.theme-picker-option:focus-visible {
   background: color-mix(in srgb, var(--chrome-blue) 10%, transparent);
 }
 

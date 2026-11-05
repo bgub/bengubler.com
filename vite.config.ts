@@ -101,6 +101,8 @@ const config = defineConfig({
       },
     }),
     nitro({
+      // HarfBuzz loads hb.wasm dynamically, so include its runtime assets.
+      traceDeps: ["harfbuzzjs*"],
       noExternals: [
         /^gt-i18n$/,
         /^generaltranslation(\/.*)?$/,

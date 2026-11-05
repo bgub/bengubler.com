@@ -18,12 +18,12 @@
     "@bgub/fig": "*"
   },
   "dependencies": {
-    "@generaltranslation/format": "0.1.4",
-    "@tanstack/start-server-core": "1.169.25",
-    "generaltranslation": "9.1.0",
-    "gt-i18n": "1.0.10"
+    "@generaltranslation/format": "0.1.9",
+    "@tanstack/start-server-core": "1.169.45",
+    "generaltranslation": "9.5.9",
+    "gt-i18n": "1.0.40"
   },
   "devDependencies": {
-    "@bgub/fig": "0.1.2"
+    "@bgub/fig": "2.1.0"
   }
 }

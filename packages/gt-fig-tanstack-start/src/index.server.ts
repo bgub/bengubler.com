@@ -1,4 +1,4 @@
-import { getRequest, getResponseHeaders } from "@tanstack/start-server-core";
+import { appendResponseHeader, getRequest } from "@tanstack/start-server-core";
 import {
   resolveRequestLocale,
   serializeLocaleCookie,
@@ -40,10 +40,7 @@ export function getLocale(): string {
     cookie: request.headers.get("cookie"),
     pathname: new URL(request.url).pathname,
   });
-  getResponseHeaders().append(
-    "Set-Cookie",
-    serializeLocaleCookie(config, locale),
-  );
+  appendResponseHeader("Set-Cookie", serializeLocaleCookie(config, locale));
   requestLocales.set(request, locale);
   return locale;
 }

@@ -3,7 +3,10 @@ import {
   createMiddleware,
   createStart,
 } from "@bgub/fig-tanstack-start";
-import { getResponseHeaders } from "@tanstack/start-server-core";
+import {
+  getResponseHeaders,
+  setResponseHeader,
+} from "@tanstack/start-server-core";
 import {
   prepareDirectContentRequest,
   removeLocaleCookie,
@@ -17,7 +20,11 @@ const directContentMiddleware = createMiddleware().server(
   async ({ request, next }) => {
     const directContentRequest = prepareDirectContentRequest(request);
     const result = await next();
-    if (directContentRequest) removeLocaleCookie(getResponseHeaders());
+    if (directContentRequest) {
+      const headers = new Headers([...getResponseHeaders()]);
+      removeLocaleCookie(headers);
+      setResponseHeader("Set-Cookie", headers.getSetCookie());
+    }
     return result;
   },
 );

@@ -1,0 +1,19 @@
+diff --git a/dist/index.node.js b/dist/index.node.js
+index 4f360de7f45abe8b89697a6f3c20b6b8f1a7548a..f9828aefa577066abbe3335b7ddff36d1c9c158d 100644
+--- a/dist/index.node.js
++++ b/dist/index.node.js
+@@ -1,3 +1,5 @@
++// Keep the HarfBuzz Node loader external so it can resolve its bundled WASM.
++import harfbuzzjs from "harfbuzzjs";
+ var __create = Object.create;
+ var __defProp = Object.defineProperty;
+ var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+@@ -15395,7 +15397,7 @@ try {
+ }
+ 
+ // node_modules/.pnpm/satori@0.33.5/node_modules/satori/dist/index.js
+-var import_harfbuzzjs = __toESM(require_harfbuzzjs(), 1);
++var import_harfbuzzjs = { default: harfbuzzjs };
+ var ZI = Object.create;
+ var Jr = Object.defineProperty;
+ var jI = Object.getOwnPropertyDescriptor;

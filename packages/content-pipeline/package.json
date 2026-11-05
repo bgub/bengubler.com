@@ -12,9 +12,9 @@
     "test": "node --experimental-strip-types --test tests/*.test.ts"
   },
   "dependencies": {
-    "@markdoc/markdoc": "^0.5.8",
+    "@markdoc/markdoc": "^0.5.11",
     "github-slugger": "^2.0.0",
-    "highlight.js": "^11.11.1",
+    "highlight.js": "^11.12.0",
     "title": "^4.0.1"
   }
 }

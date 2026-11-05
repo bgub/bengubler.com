@@ -14,7 +14,7 @@
     "isolatedModules": true,
     "jsx": "react-jsx",
     "jsxImportSource": "@bgub/fig-dom",
-    "types": ["vite/client"],
+    "types": [],
     "paths": {
       "@/*": ["./src/*"],
       "fig-content:data": ["./.fig-content/generated"],
@@ -29,5 +29,5 @@
     "**/*.tsx",
     ".fig-content/generated/**/*.ts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules", ".output", ".vercel", "dist"]
 }
