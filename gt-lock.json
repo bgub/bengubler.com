@@ -1088,6 +1088,38 @@
         }
       },
       "fileName": "content/en/frontend/2026-08-14-introducing-fig-ui-runtime.md"
+    },
+    {
+      "fileId": "67ebb3e222f22ea374a2a23d22fe397d0745aa6a75671aa9127f6cbd93dfd0ab",
+      "versionId": "ac19bf71ed8a5b2f96e99397b907d75caf06deba754d3525b7ca94c8a9caf3b3",
+      "translations": {
+        "cs": {
+          "updatedAt": "2026-12-06T00:40:34.381Z",
+          "fileName": "content/cs/frontend/2026-12-05-react-fiber-architecture.md",
+          "postProcessHash": "be83befbc1f1e2309ef262b2821397ea165a7f93d5b83eb75b9ac778dcdbc30c"
+        },
+        "ru": {
+          "updatedAt": "2026-12-06T00:40:34.382Z",
+          "fileName": "content/ru/frontend/2026-12-05-react-fiber-architecture.md",
+          "postProcessHash": "336a93b69b00199f44c3813fdd211fcdccc1798fcef741423e625a3c46bc1db1"
+        },
+        "eo": {
+          "updatedAt": "2026-12-06T00:40:34.383Z",
+          "fileName": "content/eo/frontend/2026-12-05-react-fiber-architecture.md",
+          "postProcessHash": "22119b08b59ad5cd9d3757acefde1a84da1a89c3534cc127201ed934472e6ae0"
+        },
+        "ar": {
+          "updatedAt": "2026-12-06T00:40:34.383Z",
+          "fileName": "content/ar/frontend/2026-12-05-react-fiber-architecture.md",
+          "postProcessHash": "295d580569d412f04fd9d4e863225124a074e66d12bdccc1bd05ee977aafd40e"
+        },
+        "sk": {
+          "updatedAt": "2026-12-06T00:40:34.383Z",
+          "fileName": "content/sk/frontend/2026-12-05-react-fiber-architecture.md",
+          "postProcessHash": "07e78dced8ecd12373e517832b217ac23713a991119a7c60905f8f0e78bc7aa7"
+        }
+      },
+      "fileName": "content/en/frontend/2026-12-05-react-fiber-architecture.md"
     }
   ]
 }
