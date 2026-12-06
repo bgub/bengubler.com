@@ -16,7 +16,7 @@ export function ProjectList({ projects }: { projects: Project[] }) {
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              class="project-list-row block hover:bg-rule-soft/30 transition-colors text-inherit no-underline"
+              class="project-list-row block text-inherit no-underline"
             >
               <div class="project-row">
                 <div class="project-name font-serif text-lg font-medium text-foreground leading-tight">

@@ -59,40 +59,40 @@
     ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
     monospace;
   --radius: 0.25rem;
-  /* Warm editorial palette — light */
-  --background: #faf6ef;
-  --foreground: #2a2722;
-  --card: #fffdf8;
-  --card-foreground: #2a2722;
-  --popover: #fffdf8;
-  --popover-foreground: #2a2722;
-  --primary: #2a2722;
-  --primary-foreground: #faf6ef;
-  --secondary: #f4eee3;
-  --secondary-foreground: #2a2722;
-  --muted: #f4eee3;
-  --muted-foreground: #6b6357;
-  --accent: #f4eee3;
-  --accent-foreground: #2a2722;
+  /* Light palette */
+  --background: #fafaf9;
+  --foreground: #1d1e21;
+  --card: #ffffff;
+  --card-foreground: #1d1e21;
+  --popover: #ffffff;
+  --popover-foreground: #1d1e21;
+  --primary: #1d1e21;
+  --primary-foreground: #fafaf9;
+  --secondary: #f1f1ef;
+  --secondary-foreground: #1d1e21;
+  --muted: #f1f1ef;
+  --muted-foreground: #6c6f75;
+  --accent: #f1f1ef;
+  --accent-foreground: #1d1e21;
   --destructive: #b91c1c;
-  --border: #e5ddcd;
-  --input: #e5ddcd;
-  --ring: #b5ab9b;
-  /* Warm accents */
-  --peach: #e8d5c4;
-  --peach-deep: #c69a72;
-  --sage: #c9d8c5;
-  --sage-deep: #7a9578;
-  --lavender: #d4c5e2;
-  --lavender-deep: #8a77a3;
-  --buttercream: #f0e4c4;
+  --border: #e3e3e0;
+  --input: #e3e3e0;
+  --ring: #b3b5b9;
+  /* Accents */
+  --peach: #ecd9c8;
+  --peach-deep: #c0926a;
+  --sage: #cddbc9;
+  --sage-deep: #6f8c6d;
+  --lavender: #d9cde6;
+  --lavender-deep: #81709c;
+  --buttercream: #f1e7c9;
   /* Shell — chrome surface (body bg, sidebar, mobile nav, mobile header) */
-  --shell: #f4eee3;
-  --ink-soft: #4a443c;
-  --ink-mute: #807668;
-  --ink-faint: #b5ab9b;
-  --rule: #e5ddcd;
-  --rule-soft: #efe7d6;
+  --shell: #f0f0ed;
+  --ink-soft: #44464b;
+  --ink-mute: #74777d;
+  --ink-faint: #b3b5b9;
+  --rule: #e3e3e0;
+  --rule-soft: #ececea;
 }
 
 html[lang="ar"] {
@@ -1247,7 +1247,7 @@ li:last-child > .project-list-row,
   --chrome-blue: #557da8;
   --chrome-yellow: #6f9eaa;
   --chrome-violet: #8876ad;
-  --chrome-ink: #35383d;
+  --chrome-ink: #2c2f35;
   --panel-shadow: 4px 4px 0
     color-mix(in srgb, var(--chrome-ink) 14%, transparent);
 }
