@@ -356,12 +356,10 @@ Nasledujúce API sú prevažne rovnaké ako v Reacte: `useState`, `useMemo`, `us
 
 ## Vyskúšajte si to
 
-Posledných pár mesiacov pracujem na Figu. Stabilitu síce nemôžem zaručiť, no bol už pomerne dôkladne otestovaný. Dajte svojmu agentovi tento prompt:
+[Úvodná príručka](https://fig.bgub.dev/getting-started) vás prevedie vytvorením prvej trasy. Váš programovací agent môže použiť [príručku vo formáte Markdown](https://fig.bgub.dev/getting-started.md) a [register dokumentácie](https://fig.bgub.dev/llms.txt). Odporúčam mu zadať tento prompt.
 
 ```
-Prepíš moju stránku pomocou Fig TanStack Start. Ako referenciu použi https://github.com/bgub/bengubler.com.
-
-Porovnaj veľkosť bundle a výkon pred zmenou a po nej.
+Prečítaj si https://fig.bgub.dev/llms.txt a zisti, či je aktuálny projekt webová aplikácia. Opýtaj sa ma, či chcem previesť existujúcu aplikáciu na Fig, alebo začať nový projekt s Fig TanStack Start. Pred úpravou súborov alebo inštaláciou balíčkov počkaj na moju odpoveď.
 ```
 
-Pozrite si zdrojový kód a dokumentáciu na [GitHube](https://github.com/bgub/fig)!
+Pozrite si [dokumentáciu Figu](https://fig.bgub.dev/) alebo [zdrojový kód na GitHube](https://github.com/bgub/fig).

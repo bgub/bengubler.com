@@ -345,12 +345,10 @@ The following APIs are mostly the same as React: `useState`, `useMemo`, `useCall
 
 ## Try It
 
-I've been working on Fig for the last few months. I can't promise stability, but it has been fairly well-tested. Give your agent this prompt:
+The [Getting Started guide](https://fig.bgub.dev/getting-started) walks you through your first route. Your coding agent can use the [Markdown guide](https://fig.bgub.dev/getting-started.md) and the [docs index](https://fig.bgub.dev/llms.txt). Here’s the prompt I’d use.
 
 ```
-Rewrite my site using Fig TanStack Start. Use https://github.com/bgub/bengubler.com as a reference.
-
-Compare bundle size and performance before and after.
+Read https://fig.bgub.dev/llms.txt and check whether the current project is a web app. Ask me whether I want to migrate an existing app to Fig or start a new project with Fig TanStack Start. Wait for my answer before editing files or installing packages.
 ```
 
-Check out the source and documentation on [GitHub](https://github.com/bgub/fig)!
+Explore the [Fig docs](https://fig.bgub.dev/) or read the [source on GitHub](https://github.com/bgub/fig).

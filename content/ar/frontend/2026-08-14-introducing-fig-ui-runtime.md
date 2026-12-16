@@ -356,12 +356,10 @@ function Counter() {
 
 ## جرّبه
 
-عملتُ على Fig خلال الأشهر القليلة الماضية. لا أستطيع ضمان استقراره، لكنه خضع لاختبارات جيدة إلى حدّ ما. أعطِ وكيلك هذا الموجّه:
+يشرح [دليل البدء](https://fig.bgub.dev/getting-started) كيفية إنشاء مسارك الأول. يمكن لوكيل البرمجة الاستعانة [بنسخة Markdown من الدليل](https://fig.bgub.dev/getting-started.md) و[فهرس التوثيق](https://fig.bgub.dev/llms.txt). أقترح أن تعطيه التوجيه التالي.
 
 ```
-أعد كتابة موقعي باستخدام Fig TanStack Start. استخدم https://github.com/bgub/bengubler.com كمرجع.
-
-قارن بين حجم الحزمة والأداء قبل التغيير وبعده.
+اقرأ https://fig.bgub.dev/llms.txt وتحقّق مما إذا كان المشروع الحالي تطبيق ويب. اسألني إن كنت أريد نقل تطبيق موجود إلى Fig أم بدء مشروع جديد باستخدام Fig TanStack Start. انتظر إجابتي قبل تعديل أي ملفات أو تثبيت أي حزم.
 ```
 
-اطّلع على الشفرة المصدرية والتوثيق على [GitHub](https://github.com/bgub/fig)!
+تصفّح [توثيق Fig](https://fig.bgub.dev/) أو اطّلع على [الشفرة المصدرية على GitHub](https://github.com/bgub/fig).

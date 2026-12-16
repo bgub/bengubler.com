@@ -356,12 +356,10 @@ La jenaj API-oj estas plejparte samaj kiel tiuj de React: `useState`, `useMemo`,
 
 ## Provu
 
-Mi laboras pri Fig jam de kelkaj monatoj. Mi ne povas garantii stabilecon, sed ĝi estas sufiĉe bone testita. Donu al via aganto jenan prompton:
+La [enkonduka gvidilo](https://fig.bgub.dev/getting-started) montras kiel krei vian unuan itineron. Via programa aganto povas uzi la [gvidilon en Markdown](https://fig.bgub.dev/getting-started.md) kaj la [indekson de la dokumentaro](https://fig.bgub.dev/llms.txt). Mi proponas doni al ĝi la jenan instrukcion.
 
 ```
-Reverku mian retejon per Fig TanStack Start. Uzu https://github.com/bgub/bengubler.com kiel referencon.
-
-Komparu la grandecon de la pakaĵo kaj la rendimenton antaŭ kaj post.
+Legu https://fig.bgub.dev/llms.txt kaj kontrolu ĉu la nuna projekto estas reta aplikaĵo. Demandu min ĉu mi volas migri ekzistantan aplikaĵon al Fig aŭ komenci novan projekton per Fig TanStack Start. Atendu mian respondon antaŭ ol redakti dosierojn aŭ instali pakaĵojn.
 ```
 
-Rigardu la fontkodon kaj dokumentaron en [GitHub](https://github.com/bgub/fig)!
+Esploru la [dokumentaron de Fig](https://fig.bgub.dev/) aŭ legu la [fontkodon en GitHub](https://github.com/bgub/fig).
