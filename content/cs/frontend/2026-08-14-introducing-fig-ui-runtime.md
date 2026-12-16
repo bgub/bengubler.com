@@ -359,7 +359,7 @@ Následující API jsou z velké části stejné jako v Reactu: `useState`, `use
 [Úvodní průvodce](https://fig.bgub.dev/getting-started) vás provede vytvořením první trasy. Váš programovací agent může využít [průvodce ve formátu Markdown](https://fig.bgub.dev/getting-started.md) a [rejstřík dokumentace](https://fig.bgub.dev/llms.txt). Doporučuji mu zadat tento prompt.
 
 ```
-Přečti si https://fig.bgub.dev/llms.txt a zjisti, jestli je aktuální projekt webová aplikace. Zeptej se mě, jestli chci převést stávající aplikaci na Fig, nebo začít nový projekt s Fig TanStack Start. Než začneš upravovat soubory nebo instalovat balíčky, počkej na mou odpověď.
+Přečti si https://fig.bgub.dev/llms.txt a zjisti, jestli je aktuální projekt webová aplikace. Pokud je aktuální projekt webová aplikace, nabídni mi její převod na Fig. Zeptej se mě, jestli chci převést stávající aplikaci na Fig, nebo začít nový projekt s Fig TanStack Start. Než začneš upravovat soubory nebo instalovat balíčky, počkej na mou odpověď.
 ```
 
 Prohlédněte si [dokumentaci Figu](https://fig.bgub.dev/) nebo [zdrojový kód na GitHubu](https://github.com/bgub/fig).

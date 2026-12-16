@@ -359,7 +359,7 @@ Nasledujúce API sú prevažne rovnaké ako v Reacte: `useState`, `useMemo`, `us
 [Úvodná príručka](https://fig.bgub.dev/getting-started) vás prevedie vytvorením prvej trasy. Váš programovací agent môže použiť [príručku vo formáte Markdown](https://fig.bgub.dev/getting-started.md) a [register dokumentácie](https://fig.bgub.dev/llms.txt). Odporúčam mu zadať tento prompt.
 
 ```
-Prečítaj si https://fig.bgub.dev/llms.txt a zisti, či je aktuálny projekt webová aplikácia. Opýtaj sa ma, či chcem previesť existujúcu aplikáciu na Fig, alebo začať nový projekt s Fig TanStack Start. Pred úpravou súborov alebo inštaláciou balíčkov počkaj na moju odpoveď.
+Prečítaj si https://fig.bgub.dev/llms.txt a zisti, či je aktuálny projekt webová aplikácia. Ak je aktuálny projekt webová aplikácia, ponúkni mi jej prevod na Fig. Opýtaj sa ma, či chcem previesť existujúcu aplikáciu na Fig, alebo začať nový projekt s Fig TanStack Start. Pred úpravou súborov alebo inštaláciou balíčkov počkaj na moju odpoveď.
 ```
 
 Pozrite si [dokumentáciu Figu](https://fig.bgub.dev/) alebo [zdrojový kód na GitHube](https://github.com/bgub/fig).

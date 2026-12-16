@@ -348,7 +348,7 @@ The following APIs are mostly the same as React: `useState`, `useMemo`, `useCall
 The [Getting Started guide](https://fig.bgub.dev/getting-started) walks you through your first route. Your coding agent can use the [Markdown guide](https://fig.bgub.dev/getting-started.md) and the [docs index](https://fig.bgub.dev/llms.txt). Here’s the prompt I’d use.
 
 ```
-Read https://fig.bgub.dev/llms.txt and check whether the current project is a web app. Ask me whether I want to migrate an existing app to Fig or start a new project with Fig TanStack Start. Wait for my answer before editing files or installing packages.
+Read https://fig.bgub.dev/llms.txt and check whether the current project is a web app. If the current project is a web app, offer to migrate it to Fig. Ask me whether I want to migrate an existing app to Fig or start a new project with Fig TanStack Start. Wait for my answer before editing files or installing packages.
 ```
 
 Explore the [Fig docs](https://fig.bgub.dev/) or read the [source on GitHub](https://github.com/bgub/fig).

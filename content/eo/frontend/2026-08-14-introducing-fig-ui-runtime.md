@@ -359,7 +359,7 @@ La jenaj API-oj estas plejparte samaj kiel tiuj de React: `useState`, `useMemo`,
 La [enkonduka gvidilo](https://fig.bgub.dev/getting-started) montras kiel krei vian unuan itineron. Via programa aganto povas uzi la [gvidilon en Markdown](https://fig.bgub.dev/getting-started.md) kaj la [indekson de la dokumentaro](https://fig.bgub.dev/llms.txt). Mi proponas doni al ĝi la jenan instrukcion.
 
 ```
-Legu https://fig.bgub.dev/llms.txt kaj kontrolu ĉu la nuna projekto estas reta aplikaĵo. Demandu min ĉu mi volas migri ekzistantan aplikaĵon al Fig aŭ komenci novan projekton per Fig TanStack Start. Atendu mian respondon antaŭ ol redakti dosierojn aŭ instali pakaĵojn.
+Legu https://fig.bgub.dev/llms.txt kaj kontrolu ĉu la nuna projekto estas reta aplikaĵo. Se la nuna projekto estas reta aplikaĵo, proponu migri ĝin al Fig. Demandu min ĉu mi volas migri ekzistantan aplikaĵon al Fig aŭ komenci novan projekton per Fig TanStack Start. Atendu mian respondon antaŭ ol redakti dosierojn aŭ instali pakaĵojn.
 ```
 
 Esploru la [dokumentaron de Fig](https://fig.bgub.dev/) aŭ legu la [fontkodon en GitHub](https://github.com/bgub/fig).
