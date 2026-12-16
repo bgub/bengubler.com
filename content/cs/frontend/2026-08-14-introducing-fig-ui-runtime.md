@@ -356,12 +356,10 @@ Následující API jsou z velké části stejné jako v Reactu: `useState`, `use
 
 ## Vyzkoušejte si to
 
-Posledních několik měsíců pracuji na Fig. Nemohu zaručit stabilitu, ale Fig už byl poměrně důkladně otestován. Dejte svému agentovi tento prompt:
+[Úvodní průvodce](https://fig.bgub.dev/getting-started) vás provede vytvořením první trasy. Váš programovací agent může využít [průvodce ve formátu Markdown](https://fig.bgub.dev/getting-started.md) a [rejstřík dokumentace](https://fig.bgub.dev/llms.txt). Doporučuji mu zadat tento prompt.
 
 ```
-Přepiš můj web pomocí Fig TanStack Start. Jako referenci použij https://github.com/bgub/bengubler.com.
-
-Porovnej velikost bundlu a výkon před a po.
+Přečti si https://fig.bgub.dev/llms.txt a zjisti, jestli je aktuální projekt webová aplikace. Pokud je aktuální projekt webová aplikace, nabídni mi její převod na Fig. Zeptej se mě, jestli chci převést stávající aplikaci na Fig, nebo začít nový projekt s Fig TanStack Start. Než začneš upravovat soubory nebo instalovat balíčky, počkej na mou odpověď.
 ```
 
-Zdrojový kód a dokumentaci najdete na [GitHubu](https://github.com/bgub/fig)!
+Prohlédněte si [dokumentaci Figu](https://fig.bgub.dev/) nebo [zdrojový kód na GitHubu](https://github.com/bgub/fig).
